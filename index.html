@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Priti Raje | Creative Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #6366f1;
+            --secondary-color: #a855f7;
+            --dark-bg: #0f172a;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #f8fafc;
+            scroll-behavior: smooth;
+        }
+
+        /* Navbar Glass Effect */
+        .navbar {
+            background: rgba(255, 255, 255, 0.85) !important;
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            background: radial-gradient(circle at top right, #e0e7ff, #f8fafc);
+            display: flex;
+            align-items: center;
+            padding-top: 80px;
+        }
+
+        .profile-frame {
+            position: relative;
+            display: inline-block;
+        }
+
+        .profile-frame::before {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: -10px;
+            right: 10px;
+            bottom: 10px;
+            border: 3px dashed var(--primary-color);
+            border-radius: 50%;
+            animation: rotate 15s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+
+        .profile-img {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 5px solid white;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.1);
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Interactive Cards */
+        .glass-card {
+            background: white;
+            border-radius: 20px;
+            padding: 25px;
+            border: 1px solid rgba(0,0,0,0.05);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+
+        .glass-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+            border-color: var(--primary-color);
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            text-align: center;
+            color: var(--dark-bg);
+        }
+
+        .btn-gradient {
+            background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 50px;
+            font-weight: 600;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .btn-gradient:hover {
+            box-shadow: 0 10px 20px rgba(99, 102, 241, 0.3);
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .skill-badge {
+            background: #eff6ff;
+            color: #1e40af;
+            padding: 8px 15px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            display: inline-block;
+            margin: 5px;
+        }
+
+        footer { background: #0f172a; color: white; padding: 60px 0; }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-primary" href="#">PRITI RAJE</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="btn-gradient" href="#home">Home</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn-gradient" href="#about">About</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn-gradient" href="#achievements">Achievements</a></li>
+                    <li class="nav-item ms-lg-3"><a class="btn-gradient" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-7 text-center text-md-start">
+                    <h5 class="text-primary fw-bold mb-3">WEB DEVELOPER & DATA ANALYST</h5>
+                    <h1 class="display-3 fw-bold mb-4">Hello, I'm <br><span class="text-primary">Priti Raje</span></h1>
+                    <p class="lead text-muted mb-4">Passionate about building clean web applications and analyzing complex data trends.</p>
+                    <div class="social-links">
+                        <a href="#" class="text-dark fs-3 me-3"><i class="fab fa-github"></i></a>
+                        <a href="#" class="text-primary fs-3 me-3"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-5 text-center mt-5 mt-md-0">
+                    <div class="profile-frame">
+                        <img src="preeet.jpeg" alt="Priti Raje" class="profile-img">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-5 bg-white">
+        <div class="container py-5">
+            <h2 class="section-title">About Me</h2>
+            <div class="row g-4">
+                <div class="col-md-6">
+                    <div class="glass-card">
+                        <h4 class="mb-4"><i class="fas fa-graduation-cap text-primary me-2"></i> Education</h4>
+                        <div class="ms-2">
+                            <h6 class="fw-bold mb-1">Bachlors of Computer Application</h6>
+                            <p class="text-muted">Shivaji University</p>
+                            <h6 class="fw-bold mb-1">Master of Computer Application</h6>
+                            <p class="text-muted">DYP Agriculture & Technical University</p>
+                            <hr>
+                            <h6 class="fw-bold mb-1">Data Science Project</h6>
+                            <p class="text-muted">Heart Disease Analysis (Tableau & GitHub)</p>
+                            <h6 class="fw-bold mb-1">Website Project</h6>
+                            <p class="text-muted">Online shopping system (Html & PHP)</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="glass-card">
+                        <h4 class="mb-4"><i class="fas fa-code text-primary me-2"></i> Skills</h4>
+                        <div class="d-flex flex-wrap">
+                            <span class="skill-badge">Tableau</span>
+                            <span class="skill-badge">Python </span>
+                            <span class="skill-badge">MySQL</span>
+                            <span class="skill-badge">Flutter</span>
+                            <span class="skill-badge">Bootstrap</span>
+                            <span class="skill-badge">GitHub</span>
+                            <span class="skill-badge">AWS</span>
+                            <span class="skill-badge">Html</span>
+                            <span class="skill-badge">Java</span>
+                            <span class="skill-badge">PHP</span>
+                            <span class="skill-badge">Supabase</span>
+                              <span class="skill-badge">Data Mining</span>
+                             <span class="skill-badge">"Passionate about continuous learning and mastering new skills to bring innovative ideas to life."</span>
+                              <br><br>
+                           
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="hobbies" class="py-5 bg-light">
+        <div class="container py-5 text-center">
+            <h2 class="section-title">Hobbies</h2>
+            <div class="row g-4">
+                <div class="col-md-3">
+                    <div class="glass-card">
+                        <i class="fas fa-camera fa-2x text-primary mb-3"></i>
+                        <h6>Photography</h6>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="glass-card">
+                        <i class="fas fa-music fa-2x text-primary mb-3"></i>
+                        <h6>Music</h6>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="glass-card">
+                        <i class="fas fa-laptop-code fa-2x text-primary mb-3"></i>
+                        <h6>Coding</h6>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="glass-card">
+                        <i class="fas fa-pencil-alt fa-2x text-primary mb-3"></i>
+                        <h6>Designing</h6>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="achievements" class="py-5 bg-white">
+        <div class="container py-5">
+            <h2 class="section-title">My Achievements</h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="glass-card text-center p-2">
+                        <img src="sql.PNG" class="img-fluid rounded mb-3" alt="Certificate">
+                        <p class="fw-bold">SQL Certificate</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass-card text-center p-2">
+                        <img src="aws.PNG" class="img-fluid rounded mb-3" alt="Certificate">
+                        <p class="fw-bold">Amazon web Service</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass-card text-center p-2">
+                        <img src="Business analy.PNG" class="img-fluid rounded mb-3" alt="Certificate">
+                        <p class="fw-bold">Business Analyst with Excel</p>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="glass-card text-center p-2">
+                        <img src="Data mining.PNG" class="img-fluid rounded mb-3" alt="Certificate">
+                        <p class="fw-bold">Data Mining Certificate</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass-card text-center p-2">
+                        <img src="AI data analyst.PNG" class="img-fluid rounded mb-3" alt="Certificate">
+                        <p class="fw-bold">Data Analytics with AI </p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="glass-card text-center p-2">
+                        <img src="future skill.PNG" class="img-fluid rounded mb-3" alt="Certificate">
+                        <p class="fw-bold"> Digital Application Fundamental</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact">
+        <div class="container text-center">
+            <h2 class="mb-4">Let's Connect</h2>
+            <p class="mb-1">Email: pritiraje25@gmail.com</p>
+            <p class="mb-4">Phone: +91 7796777165</p>
+            <p class="mb-4">Address: At Post-Pattankodoli Dist-Kolhapur</p>
+            <div class="mb-5">
+                <a href="https://www.linkedin.com/in/priti-raje" class="text-white mx-3 fs-3"><i class="fab fa-linkedin"></i></a>
+                <a href="https://github.com/pritiraje" class="text-white mx-3 fs-3"><i class="fab fa-github"></i></a>
+            </div>
+            <p class="small opacity-50">© 2026 Designed by Priti Raje</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
